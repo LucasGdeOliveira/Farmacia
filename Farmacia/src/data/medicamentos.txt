@@ -1,0 +1,3 @@
+Dorflex;10;Comprimido
+Decongex;2;Gotas
+Nebacetim;25;Pomada
